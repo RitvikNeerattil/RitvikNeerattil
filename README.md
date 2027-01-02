@@ -11,8 +11,8 @@ I'm a computer science student at the University of South Carolina, graduating M
 
 ### Currently working on
 
-<a href="https://github.com/RitvikNeerattil/packet-lab-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/packet-lab-analyzer-dark.svg"><img src="assets/packet-lab-analyzer-light.svg" width="400" alt="packet-lab-analyzer: upload a packet capture, get back what went wrong on the network in plain English. Python, early build."></picture></a>
-<a href="https://github.com/RitvikNeerattil/gamecock-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gamecock-planner-dark.svg"><img src="assets/gamecock-planner-light.svg" width="400" alt="gamecock-planner: degree planner for UofSC students. Check what you have left and map out your semesters. Python, early build."></picture></a>
+<a href="https://github.com/RitvikNeerattil/packet-lab-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/packet-lab-analyzer-dark.svg"><img src="assets/packet-lab-analyzer-light.svg" width="400" alt="packet-lab-analyzer: upload a packet capture, get back what went wrong on the network in plain English. Python. Detects 11 network problems."></picture></a>
+<a href="https://github.com/RitvikNeerattil/gamecock-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gamecock-planner-dark.svg"><img src="assets/gamecock-planner-light.svg" width="400" alt="gamecock-planner: degree planner for UofSC students. Check what you have left and map out your semesters. Python. 209 UofSC programs loaded."></picture></a>
 
 ### Experience
 

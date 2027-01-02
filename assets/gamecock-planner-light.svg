@@ -5,5 +5,5 @@
 <text x="22" y="72" font-size="15" fill="#1f2328">Degree planner for UofSC students. Check what</text><text x="22" y="94" font-size="15" fill="#1f2328">you have left and map out your semesters.</text>
 <circle cx="28" cy="117" r="6" fill="#3572a5"/>
 <text x="41" y="121.500" font-size="13" fill="#59636e">Python</text>
-<text x="378" y="121.500" font-size="13" text-anchor="end" fill="#59636e">Early build: core data model done</text>
+<text x="378" y="121.500" font-size="13" text-anchor="end" fill="#59636e">209 UofSC programs loaded</text>
 </svg>
